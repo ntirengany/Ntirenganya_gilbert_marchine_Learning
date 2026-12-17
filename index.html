@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Practical CAT – Unsupervised Learning</title>
+<style>
+:root{--bg:#f6f7f9;--card:#fff;--text:#1c2430;--muted:#5b6675;--accent:#0f766e;--accent2:#b45309;--border:#e2e6ec}
+@media (prefers-color-scheme:dark){:root{--bg:#10151c;--card:#18202a;--text:#e8edf3;--muted:#9aa6b5;--accent:#2dd4bf;--accent2:#fbbf24;--border:#2a3441}}
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--text);line-height:1.55}
+.wrap{max-width:900px;margin:0 auto;padding:56px 20px}
+header h1{font-size:clamp(1.7rem,4vw,2.4rem);margin:0 0 8px}
+header p{color:var(--muted);margin:0 0 36px;max-width:60ch}
+.grid{display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}
+.card{display:flex;flex-direction:column;background:var(--card);border:1px solid var(--border);border-radius:14px;padding:24px;text-decoration:none;color:inherit;transition:transform .15s,box-shadow .15s,border-color .15s}
+.card:hover,.card:focus-visible{transform:translateY(-3px);box-shadow:0 10px 24px rgba(0,0,0,.12);border-color:var(--c)}
+.q1{--c:var(--accent)}.q2{--c:var(--accent2)}
+.tag{font-size:.75rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--c)}
+.card h2{font-size:1.25rem;margin:6px 0 10px}
+.card p{margin:0 0 14px;color:var(--muted);font-size:.95rem}
+.card ul{margin:0 0 18px;padding-left:18px;color:var(--muted);font-size:.9rem}
+.open{margin-top:auto;font-weight:600;color:var(--c)}
+footer{margin-top:36px;color:var(--muted);font-size:.85rem}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>Practical CAT – Unsupervised Learning</h1>
+    <p>Two notebooks applying K-Means, hierarchical clustering and PCA to segment customers and households.</p>
+  </header>
+  <div class="grid">
+    <a class="card q1" href="Q1_Isoko_Customer_Segmentation.html">
+      <span class="tag">Question 1</span>
+      <h2>Isoko Supermarket Customer Segmentation</h2>
+      <p>Find customer segments and recommend a promotion for each.</p>
+      <ul>
+        <li>Data preparation: load, clean, scale</li>
+        <li>K-Means and hierarchical clustering</li>
+        <li>PCA and report to the manager</li>
+      </ul>
+      <span class="open">Open notebook →</span>
+    </a>
+    <a class="card q2" href="Rwanda_Household_Energy_Unsupervised_Learning_Q2.html">
+      <span class="tag">Question 2</span>
+      <h2>Rwanda Household Energy Consumption</h2>
+      <p>Group 200 simulated households by monthly energy use to guide clean-energy interventions.</p>
+      <ul>
+        <li>Choosing and evaluating the number of clusters</li>
+        <li>K-Means vs hierarchical comparison</li>
+        <li>PCA, segment interpretation and actions</li>
+      </ul>
+      <span class="open">Open notebook →</span>
+    </a>
+  </div>
+  <footer>Keep index.html in the same folder as both notebook files so the links work.</footer>
+</div>
+</body>
+</html>
